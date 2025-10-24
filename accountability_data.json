@@ -1,0 +1,12 @@
+{
+  "groups": {
+    "-4822603483": {
+      "accountable_user": "740175095",
+      "last_checkin": "2025-10-24T08:01:48.738264",
+      "members": [],
+      "chat_title": "Test accountability group",
+      "reminder_sent_today": false
+    }
+  },
+  "user_groups": {}
+}
